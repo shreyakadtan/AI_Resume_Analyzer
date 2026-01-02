@@ -21,5 +21,4 @@ AI Resume Analyzer is a web-based tool that extracts skills from resumes and pro
 2. View extracted skills
 3. Get job recommendations and skill gap analysis
 
-## License
-This project is open-source under the MIT License.
+
